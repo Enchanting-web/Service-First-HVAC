@@ -5,7 +5,7 @@ import { AppwritePing } from "@/components/appwrite-ping";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { LocalBusinessSchema } from "@/components/seo/local-business-schema";
-import { VoiceWidgetLoader } from "@/components/voice-widget-loader";
+import { ChatWidgetLoader } from "@/components/chat-widget-loader";
 import { site } from "@/content/site";
 import "./globals.css";
 
@@ -66,7 +66,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${dmSans.variable} ${bebas.variable} h-full`}
     >
       <body className="flex min-h-full flex-col bg-ink">
-        <VoiceWidgetLoader />
+        <ChatWidgetLoader />
         <AppwritePing />
         <LocalBusinessSchema />
         <SiteHeader />
