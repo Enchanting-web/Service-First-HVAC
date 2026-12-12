@@ -25,7 +25,7 @@ export type LegalDocument = {
 export const privacyPolicy: LegalDocument = {
   title: "Privacy",
   titleAccent: "Policy",
-  updated: "Last Updated: November 14, 2026",
+  updated: "Last Updated: December 12, 2026",
   sections: [
     {
       heading: "1. Information We Collect",
@@ -50,15 +50,14 @@ export const privacyPolicy: LegalDocument = {
     {
       heading: "3. AI Receptionist (Voice and Chat Assistant)",
       paragraphs: [
-        `${site.name} uses an artificial intelligence ("AI") receptionist to answer questions, collect service details, and help request appointments. You may interact with it through the voice and chat widget on our website and, where offered, by phone. The AI Receptionist is an automated system, not a human.`,
-        "When you use the AI Receptionist, we and our service provider collect the information you share in the conversation (such as your name, phone number, email, service address, and a description of your HVAC issue), audio recordings of voice conversations, written transcripts and chat messages, and technical data such as your IP address, browser and device type, and the date, time, and length of the session.",
-        "Voice conversations require access to your device's microphone. Your browser will ask for your permission before the microphone is used, and you can decline or revoke that permission at any time in your browser settings.",
+        `${site.name} uses an artificial intelligence ("AI") receptionist to answer questions, collect service details, and help request appointments. You may interact with it through the chat on our website and, where offered, by phone. The AI Receptionist is an automated system, not a human.`,
+        "When you use the AI Receptionist, we and our service provider collect the information you share in the conversation (such as your name, phone number, email, service address, and a description of your HVAC issue), audio recordings of phone conversations, written transcripts and chat messages, and technical data such as your IP address, browser and device type, and the date, time, and length of the session.",
       ],
       callout: {
         heading: "Recording, Consent & Third-Party Processing",
         items: [
           "By starting a conversation with the AI Receptionist, you consent to the conversation being recorded, transcribed, and processed by AI as described in this policy. If you do not consent, please do not use the AI Receptionist and instead call or email us directly.",
-          "The AI Receptionist is powered by ElevenLabs, a third-party provider that processes conversation audio and transcripts on our behalf to operate the service. Their handling of this data is also subject to their own privacy policy.",
+          "The AI Receptionist is provided by Hi-Vis OS, which uses third-party AI providers to operate the service on our behalf: Anthropic for website chat, and ElevenLabs for phone conversations, including audio and transcripts. Their handling of this data is also subject to their own privacy policies.",
           "We use AI Receptionist conversations to respond to your request, schedule and coordinate service, follow up with you, keep records of customer communications, and review and improve the quality of our AI Receptionist. We do not sell conversation data or use it for third-party marketing.",
           "Recordings and transcripts are kept only as long as reasonably needed for these purposes or as required by law. You may ask us to delete your recordings and transcripts using the contact details below.",
           "Please do not share payment card numbers, Social Security numbers, passwords, or other sensitive information with the AI Receptionist.",
@@ -91,7 +90,7 @@ export const privacyPolicy: LegalDocument = {
 export const termsConditions: LegalDocument = {
   title: "Terms &",
   titleAccent: "Conditions",
-  updated: "Last Updated: November 14, 2026",
+  updated: "Last Updated: December 12, 2026",
   sections: [
     {
       heading: "1. Agreement to Terms",
@@ -134,7 +133,7 @@ export const termsConditions: LegalDocument = {
     {
       heading: "3. AI Receptionist",
       paragraphs: [
-        `${site.name} offers an artificial intelligence ("AI") receptionist through the voice and chat widget on our website and, where offered, by phone. By using the AI Receptionist, you agree to the following terms.`,
+        `${site.name} offers an artificial intelligence ("AI") receptionist through the chat on our website and, where offered, by phone. By using the AI Receptionist, you agree to the following terms.`,
       ],
       definitions: [
         {
